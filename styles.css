@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'sans';
+}
+@font-face {
+    font-family: "sans";
+    src: url(font/sans.ttf);
+  }
+  
+
+body{
+    overflow: hidden;
+    background: #19172e;
+    color: white;
+    text-align: center;
+    min-height: 100vh;
+}
+
+img{
+    margin: 40px;
+    border-radius: 50%;
+    transition: all 0.2s ease;
+}
+img:hover{
+    cursor: pointer;
+    box-shadow: 0 0 50px rgba(255, 55, 25, 11);
+}
+
+#message{
+    text-align: center;
+    font-size: 32px;
+    color: #fff;
+}
+
+.win{
+    color:lime;
+}
+.lose{
+    color:red;
+}
+.tie{
+    color: orange;
+}
+
+.container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin: 30px auto 30px;
+    padding: 10px;
+    max-width: 800px;
+}
+
+@media screen and (max-width: 600px) {
+    img {
+      margin: -5px;
+    }
+  }
+  
